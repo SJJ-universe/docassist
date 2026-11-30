@@ -1,0 +1,377 @@
+{
+ "created": "2026-11-25T18:02:50",
+ "server": "CPU 4 threads, -ngl 0",
+ "cases": [
+  {
+   "bundle": "제출서류_2026-0731.zip",
+   "seconds": 28.81,
+   "judgments": [
+    {
+     "item": "A-01",
+     "verdict": "met",
+     "method": "model",
+     "reason": "확률 1.00 · 근거 행사계획서 1쪽",
+     "probability": 0.9994,
+     "probs": {
+      "met": 0.9994,
+      "mismatch": 0.0,
+      "supplement": 0.0,
+      "defer": 0.0006
+     },
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽"
+     ]
+    },
+    {
+     "item": "A-02",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "계획서 세부 프로그램 4개 · 일정표에 모두 반영",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "행사일정표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "A-03",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "계획서·일정표 모두 10. 16.~18.",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "행사일정표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "A-04",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "참가 인원 180명 · 기준 300명 이하",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "사용신청서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽"
+     ]
+    },
+    {
+     "item": "B-01",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "배치표 운영요원 4명 이수 교육 기재(응급처치 교육 이수 외 2종)",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "운영요원배치표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "B-02",
+     "verdict": "mismatch",
+     "method": "rule",
+     "reason": "계획서 180명 · 배치표 150명 기준",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "운영요원배치표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "B-03",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "배치표 안전요원 1명",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "운영요원배치표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "C-01",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "행사 장소 가상시 중앙공원 잔디광장 · 계획서·신청서 일치",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "사용신청서.hwpx 1쪽"
+     ]
+    },
+    {
+     "item": "C-02",
+     "verdict": "supplement",
+     "method": "rule",
+     "reason": "보장 기간 ~10. 17. · 행사일 10. 16.~18. 미포함",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "보험가입증명서.pdf 1쪽",
+      "행사계획서.hwpx 1쪽"
+     ]
+    },
+    {
+     "item": "C-03",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "대인 1인당 1억 원 · 기준 1억 원 이상",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "보험가입증명서.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "C-04",
+     "verdict": "defer",
+     "method": "model",
+     "reason": "확률 0.79 · 문턱 0.80 미달",
+     "probability": 0.792,
+     "probs": {
+      "met": 0.207,
+      "mismatch": 0.0002,
+      "supplement": 0.0008,
+      "defer": 0.792
+     },
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽",
+      "운영요원배치표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "C-05",
+     "verdict": "defer",
+     "method": "model",
+     "reason": "확률 0.63 · 문턱 0.80 미달",
+     "probability": 0.6322,
+     "probs": {
+      "met": 0.3571,
+      "mismatch": 0.0094,
+      "supplement": 0.0014,
+      "defer": 0.6322
+     },
+     "evidence": [
+      "행사일정표.pdf 2쪽",
+      "행사계획서.hwpx 1쪽",
+      "행사일정표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "D-01",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "계획서 설치 관리 기재 · 잔디광장 북측, 무대 1동과 천막 6동",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽"
+     ]
+    },
+    {
+     "item": "D-02",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "현장 책임자 김●● 배치 · 구청장 협의 기재",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽"
+     ]
+    }
+   ]
+  },
+  {
+   "bundle": "제출서류_2026-0802.zip",
+   "seconds": 15.89,
+   "judgments": [
+    {
+     "item": "A-01",
+     "verdict": "met",
+     "method": "model",
+     "reason": "확률 1.00 · 근거 행사계획서 1쪽",
+     "probability": 0.9996,
+     "probs": {
+      "met": 0.9996,
+      "mismatch": 0.0,
+      "supplement": 0.0,
+      "defer": 0.0004
+     },
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽"
+     ]
+    },
+    {
+     "item": "A-02",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "계획서 세부 프로그램 2개 · 일정표에 모두 반영",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "행사일정표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "A-03",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "계획서·일정표 모두 11. 7.~8.",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "행사일정표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "A-04",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "참가 인원 120명 · 기준 300명 이하",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "사용신청서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽"
+     ]
+    },
+    {
+     "item": "B-01",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "배치표 운영요원 3명 이수 교육 기재(응급처치 교육 이수 외 2종) · 이수 확인 제출",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "운영요원배치표.pdf 1쪽",
+      "교육이수확인서.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "B-02",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "계획서 120명 · 배치표 120명 기준 · 운영요원 3명(기준 3명 이상)",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "운영요원배치표.pdf 1쪽",
+      "운영요원배치표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "B-03",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "배치표 안전요원 1명",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "운영요원배치표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "C-01",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "행사 장소 가상시 강변광장 · 계획서·신청서 일치",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "사용신청서.hwpx 1쪽"
+     ]
+    },
+    {
+     "item": "C-02",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "보장 기간 10. 1.~11. 30. · 행사일 11. 7.~8. 포함",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "보험가입증명서.pdf 1쪽",
+      "행사계획서.hwpx 1쪽"
+     ]
+    },
+    {
+     "item": "C-03",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "대인 1인당 1억 원 · 기준 1억 원 이상",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "보험가입증명서.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "C-04",
+     "verdict": "met",
+     "method": "model",
+     "reason": "확률 0.94 · 근거 행사계획서 1쪽",
+     "probability": 0.9395,
+     "probs": {
+      "met": 0.9395,
+      "mismatch": 0.0,
+      "supplement": 0.0002,
+      "defer": 0.0603
+     },
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽",
+      "운영요원배치표.pdf 1쪽"
+     ]
+    },
+    {
+     "item": "C-05",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "야간 프로그램 없음 · 해당 없음",
+     "probability": null,
+     "probs": null,
+     "evidence": []
+    },
+    {
+     "item": "D-01",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "계획서 설치 관리 기재 · 강변광장 중앙, 무대 1동과 천막 4동",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽"
+     ]
+    },
+    {
+     "item": "D-02",
+     "verdict": "met",
+     "method": "rule",
+     "reason": "현장 책임자 박●● 배치 · 구청장 협의 기재",
+     "probability": null,
+     "probs": null,
+     "evidence": [
+      "행사계획서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽",
+      "행사계획서.hwpx 1쪽"
+     ]
+    }
+   ]
+  }
+ ]
+}

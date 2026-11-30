@@ -1,0 +1,178 @@
+# Fictional example. No institution uses this standard. Numbers are placeholders.
+
+id: example_event
+example: true
+version: "0.5"
+title: 공공시설 행사 사용 검토 기준(예시·가상)
+applies_to: [일반단체 야외형, 야외형]
+default_threshold: 0.80
+required_docs: [application, plan, schedule, staffing, qualification, insurance]
+
+items:
+  - id: A-01
+    area: 행사 내용
+    basis: 제5조(행사 내용)
+    title: 행사 목적과 참가 대상
+    topic: 행사 목적·참가 대상
+    request: 행사 목적·내용과 참가 대상을 맞춘 계획
+    method: model
+    question: 행사계획서의 행사 목적과 프로그램 내용이 서로 맞고, 참가 대상이 일반 시민인 행사인가?
+    evidence: [행사 목적, 프로그램 내용, 참가 대상]
+    docs: [plan]
+
+  - id: A-02
+    area: 행사 내용
+    basis: 제5조(행사 내용)
+    title: 세부 프로그램 구성
+    topic: 세부 프로그램 구성
+    request: 세부 프로그램 목록
+    method: rule
+    rule: program_units_listed
+    evidence: [세부 프로그램, 프로그램명, 소요 시간]
+    docs: [plan, schedule]
+
+  - id: A-03
+    area: 행사 내용
+    basis: 제6조(행사 기간)
+    title: 일정표와 계획 기간 일치
+    topic: 일정표·계획 기간
+    request: 기간을 맞춘 일정표
+    type_specific: true
+    applies_to: [일반단체 야외형]
+    method: rule
+    rule: schedule_matches_plan
+    evidence: [행사 기간, 일정표, 1일차]
+    docs: [plan, schedule]
+
+  - id: A-04
+    area: 행사 내용
+    basis: 제4조(사용 정원)
+    title: 참가 인원이 장소 정원 이내
+    topic: 참가 인원·정원
+    request: 정원에 맞춘 참가 인원 계획
+    method: check
+    check: number_at_most
+    params: {label: [참가 인원, 참여 인원, 참가 예정 인원], value: 300, unit: 명}
+    evidence: [참가 인원, 정원]
+    docs: [application, plan]
+
+  - id: B-01
+    area: 운영 인력
+    basis: 제7조(운영 인력)
+    title: 운영요원 교육 이수 확인
+    topic: 운영요원 이수 교육
+    request: 교육 이수 확인서
+    method: rule
+    rule: staff_qualifications_listed
+    evidence: [이수 교육, 응급처치 교육, 이수 번호]
+    docs: [staffing, qualification]
+
+  - id: B-02
+    area: 운영 인력
+    basis: 제7조(운영 인력)
+    title: 운영요원 배치 인원
+    topic: 운영요원 배치
+    request: 최신 배치계획
+    method: rule
+    rule: staffing_matches_participants
+    params: {participants_per_staff: 50}
+    evidence: [참가 인원, 기준 인원, 운영요원 수]
+    docs: [plan, staffing]
+
+  - id: B-03
+    area: 운영 인력
+    basis: 제11조(야외 행사)
+    title: 안전요원 지정
+    topic: 안전요원 지정
+    request: 안전요원 배치 자료
+    type_specific: true
+    applies_to: [야외형]
+    method: rule
+    rule: safety_staff_present
+    evidence: [안전요원]
+    docs: [staffing, plan]
+
+  - id: C-01
+    area: 장소·안전
+    basis: 제3조(사용 장소)
+    title: 행사 장소 기재
+    topic: 행사 장소
+    request: 행사 장소 확인 자료
+    method: rule
+    rule: venue_stated
+    evidence: [행사 장소, 임시 시설물, 시설]
+    docs: [plan, application]
+
+  - id: C-02
+    area: 장소·안전
+    basis: 제9조(보험)
+    title: 보험 보장 기간
+    topic: 보험 증빙
+    request: 보장 기간 수정 증명
+    method: rule
+    rule: insurance_covers_period
+    evidence: [보장 기간, 보험 기간, 피보험자]
+    docs: [insurance, plan]
+
+  - id: C-03
+    area: 장소·안전
+    basis: 제9조(보험)
+    title: 배상책임 보장 한도
+    topic: 보험 보장 금액
+    request: 보장 금액 수정 증명
+    method: rule
+    rule: insurance_amount_ok
+    params: {min_person_limit: 100000000}
+    evidence: [대인, 보장 금액, 1인당]
+    docs: [insurance]
+
+  - id: C-04
+    area: 장소·안전
+    basis: 제8조(안전관리)
+    title: 안전관리 계획의 구체성
+    topic: 안전관리 계획
+    request: 구체적인 안전관리 계획(사고 대응·비상 연락·응급 조치)
+    method: model
+    question: 행사계획서에 행사 전체에 대한 안전관리 계획(사고 대응, 비상 연락, 응급 조치)이 구체적으로 적혀 있는가?
+    evidence: [안전관리 계획, 비상 연락, 응급 조치, 사고 대응]
+    docs: [plan, safety]
+
+  - id: C-05
+    area: 장소·안전
+    basis: 제8조(안전관리)
+    title: 야간 프로그램 조명·동선 계획
+    topic: 야간 프로그램 안전 계획
+    request: 야간 프로그램 안전 계획(조명·안내 인력·귀가 동선)
+    method: model
+    applies_if: has_night_program
+    not_applicable: 야간 프로그램 없음 · 해당 없음
+    applies_unknown: 야간 프로그램 여부 원문 확인
+    question: 일정표의 야간 프로그램에 대해 별도의 안전 계획(조명·안내 인력·귀가 동선)이 근거 문서에 확인되는가?
+    evidence: [야간 프로그램, 야간 안전, 조명, "20:00"]
+    docs: [schedule, plan, safety]
+
+  - id: D-01
+    area: 유형별 확인
+    basis: 제11조(야외 행사)
+    title: 시설물 설치 계획
+    topic: 시설물 설치
+    request: 시설물 설치 계획
+    type_specific: true
+    applies_to: [야외형]
+    method: rule
+    rule: setup_plan_stated
+    evidence: [설치, 임시 시설물, 전기 설비, 철거]
+    docs: [plan]
+
+  - id: D-02
+    area: 유형별 확인
+    basis: 제12조(단체 행사)
+    title: 구청 협의 결과와 현장 책임자
+    topic: 현장 책임자·구청 협의
+    request: 구청 협의 자료
+    type_specific: true
+    applies_to: [일반단체 야외형]
+    method: rule
+    rule: consultation_answered
+    evidence: [현장 책임자, 구청장, 협의]
+    docs: [plan, application]

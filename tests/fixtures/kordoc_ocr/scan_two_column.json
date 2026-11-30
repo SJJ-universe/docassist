@@ -1,0 +1,191 @@
+{
+ "success": true,
+ "fileType": "pdf",
+ "markdown": "| 1일차13:00개회 및 안전 안내 | 2일차 09:00 공원 걷기 |\n| --- | --- |\n| 1일차15:00체험 마당 | 2일차 13:00 시민 장기 자랑 |\n| 1일차18:00저녁 식사 | 2일차20:00 불및 공연 |\n\n![image](image_001.png)\n\n![image](image_002.png)",
+ "blocks": [
+  {
+   "type": "table",
+   "table": {
+    "rows": 3,
+    "cols": 2,
+    "cells": [
+     [
+      {
+       "text": "1일차13:00개회 및 안전 안내",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "2일차 09:00 공원 걷기",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "1일차15:00체험 마당",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "2일차 13:00 시민 장기 자랑",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "1일차18:00저녁 식사",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "2일차20:00 불및 공연",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ]
+    ],
+    "hasHeader": true
+   },
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 51,
+    "y": 682,
+    "width": 442,
+    "height": 66
+   }
+  },
+  {
+   "type": "image",
+   "text": "image_001.png",
+   "pageNumber": 1
+  },
+  {
+   "type": "image",
+   "text": "image_002.png",
+   "pageNumber": 1
+  }
+ ],
+ "metadata": {
+  "pageCount": 1,
+  "pageMode": "layout"
+ },
+ "warnings": [
+  {
+   "message": "1개 페이지에 OCR 적용 (내장 PP-OCRv5)",
+   "code": "OCR_APPLIED"
+  }
+ ],
+ "isImageBased": true,
+ "pageQuality": [
+  {
+   "page": 1,
+   "textChars": 0,
+   "hangulRatio": 0,
+   "controlCharRatio": 0,
+   "replacementCharRatio": 0,
+   "puaRatio": 0,
+   "hangulNoBatchimRatio": 0,
+   "hangulRareBatchimRatio": 0,
+   "needsOcr": true,
+   "ocrReason": "low_text",
+   "ocrApplied": true
+  }
+ ],
+ "qualitySummary": {
+  "totalPages": 1,
+  "totalTextChars": 0,
+  "avgHangulRatio": 0,
+  "avgControlCharRatio": 0,
+  "avgReplacementCharRatio": 0,
+  "avgPuaRatio": 0,
+  "lowTextPageCount": 1,
+  "highPuaPageCount": 0,
+  "needsOcr": false,
+  "ocrCandidatePages": []
+ },
+ "pageCount": 1,
+ "ocrLines": [
+  {
+   "pageNumber": 1,
+   "width": 1785,
+   "height": 2526,
+   "scale": 3,
+   "deskewAngle": 0,
+   "lines": [
+    {
+     "text": "1일차13:00개회 및 안전 안내",
+     "box": {
+      "x": 154,
+      "y": 281,
+      "w": 567,
+      "h": 40
+     },
+     "confidence": 0.9847385485967001
+    },
+    {
+     "text": "2일차 09:00 공원 걷기",
+     "box": {
+      "x": 962,
+      "y": 281,
+      "w": 412,
+      "h": 40
+     },
+     "confidence": 0.9513521750768026
+    },
+    {
+     "text": "1일차15:00체험 마당",
+     "box": {
+      "x": 154,
+      "y": 362,
+      "w": 415,
+      "h": 40
+     },
+     "confidence": 0.9885758849290701
+    },
+    {
+     "text": "2일차 13:00 시민 장기 자랑",
+     "box": {
+      "x": 962,
+      "y": 362,
+      "w": 515,
+      "h": 40
+     },
+     "confidence": 0.9565057224697537
+    },
+    {
+     "text": "1일차18:00저녁 식사",
+     "box": {
+      "x": 154,
+      "y": 441,
+      "w": 415,
+      "h": 40
+     },
+     "confidence": 0.9819839825996985
+    },
+    {
+     "text": "2일차20:00 불및 공연",
+     "box": {
+      "x": 962,
+      "y": 441,
+      "w": 413,
+      "h": 40
+     },
+     "confidence": 0.9532716827733176
+    }
+   ]
+  }
+ ],
+ "_fixture": {
+  "kordoc": "4.22.16",
+  "flags": [
+   "--format",
+   "json",
+   "--ocr-lines",
+   "-d"
+  ],
+  "pdf_sha256": "0dc2aa0ef6bc79053c9898afd81ca1fd2433e4d31d018c921360739ee13f02ba"
+ }
+}

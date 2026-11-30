@@ -1,0 +1,383 @@
+{
+ "success": true,
+ "fileType": "pdf",
+ "markdown": "가상 야외형 행사계획서(가상 사례)\n\n1. 행사 개요: 가상한마음시민회 3일간 가을 축제\n2. 참가 대상: 시민 누구나 60명, 현장 책임자 2명\n3. 운영 일정: 1일차 개회, 2일차 걷기, 3일차 폐회\n4. 시설물 설치: 무대 1동, 천막 6동, 철거 22:00\n5. 안전 관리: 행사 전 안전 교육, 비상 연락망 운영, 응급 조치 담당 지정\n\n| 구분 | 인원 | 비고 |\n| --- | --- | --- |\n| 운영요원 | 2명 | 출입 통제 |\n| 안전요원 | 1명 | 계단구간 |\n| 조명 | 유도등 | 야간동선 |\n\n![image](image_001.png)\n\n![image](image_002.png)",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "가상 야외형 행사계획서(가상 사례)",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 50,
+    "y": 772,
+    "width": 172,
+    "height": 11
+   },
+   "style": {
+    "fontSize": 11,
+    "fontName": "g_d0_f1"
+   }
+  },
+  {
+   "type": "list",
+   "text": "1. 행사 개요: 가상한마음시민회 3일간 가을 축제",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 50,
+    "y": 752,
+    "width": 238,
+    "height": 11
+   },
+   "style": {
+    "fontSize": 11,
+    "fontName": "g_d0_f1"
+   },
+   "listType": "ordered"
+  },
+  {
+   "type": "list",
+   "text": "2. 참가 대상: 시민 누구나 60명, 현장 책임자 2명",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 50,
+    "y": 732,
+    "width": 238,
+    "height": 11
+   },
+   "style": {
+    "fontSize": 11,
+    "fontName": "g_d0_f1"
+   },
+   "listType": "ordered"
+  },
+  {
+   "type": "list",
+   "text": "3. 운영 일정: 1일차 개회, 2일차 걷기, 3일차 폐회",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 50,
+    "y": 713,
+    "width": 241,
+    "height": 11
+   },
+   "style": {
+    "fontSize": 11,
+    "fontName": "g_d0_f1"
+   },
+   "listType": "ordered"
+  },
+  {
+   "type": "list",
+   "text": "4. 시설물 설치: 무대 1동, 천막 6동, 철거 22:00",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 50,
+    "y": 693,
+    "width": 228,
+    "height": 11
+   },
+   "style": {
+    "fontSize": 11,
+    "fontName": "g_d0_f1"
+   },
+   "listType": "ordered"
+  },
+  {
+   "type": "list",
+   "text": "5. 안전 관리: 행사 전 안전 교육, 비상 연락망 운영, 응급 조치 담당 지정",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 50,
+    "y": 673,
+    "width": 352,
+    "height": 11
+   },
+   "style": {
+    "fontSize": 11,
+    "fontName": "g_d0_f1"
+   },
+   "listType": "ordered"
+  },
+  {
+   "type": "table",
+   "table": {
+    "rows": 4,
+    "cols": 3,
+    "cells": [
+     [
+      {
+       "text": "구분",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "인원",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "비고",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "운영요원",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "2명",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "출입 통제",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "안전요원",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "1명",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "계단구간",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "조명",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "유도등",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "야간동선",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ]
+    ],
+    "hasHeader": true
+   },
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 53.666666666666664,
+    "y": 534.8333333333333,
+    "width": 391.8333333333333,
+    "height": 104.83333333333337
+   }
+  },
+  {
+   "type": "image",
+   "text": "image_001.png",
+   "pageNumber": 1
+  },
+  {
+   "type": "image",
+   "text": "image_002.png",
+   "pageNumber": 1
+  }
+ ],
+ "metadata": {
+  "pageCount": 1,
+  "pageMode": "layout"
+ },
+ "warnings": [
+  {
+   "message": "1개 페이지에 OCR 적용 (내장 PP-OCRv5)",
+   "code": "OCR_APPLIED"
+  }
+ ],
+ "pageQuality": [
+  {
+   "page": 1,
+   "textChars": 141,
+   "hangulRatio": 0.7304964539007093,
+   "controlCharRatio": 0,
+   "replacementCharRatio": 0,
+   "puaRatio": 0,
+   "hangulNoBatchimRatio": 0.4368932038834951,
+   "hangulRareBatchimRatio": 0,
+   "needsOcr": false,
+   "ocrApplied": true
+  }
+ ],
+ "qualitySummary": {
+  "totalPages": 1,
+  "totalTextChars": 141,
+  "avgHangulRatio": 0.7304964539007093,
+  "avgControlCharRatio": 0,
+  "avgReplacementCharRatio": 0,
+  "avgPuaRatio": 0,
+  "lowTextPageCount": 0,
+  "highPuaPageCount": 0,
+  "needsOcr": false,
+  "ocrCandidatePages": []
+ },
+ "pageCount": 1,
+ "ocrLines": [
+  {
+   "pageNumber": 1,
+   "width": 1785,
+   "height": 2526,
+   "scale": 3,
+   "deskewAngle": 0,
+   "regionsOnly": true,
+   "lines": [
+    {
+     "text": "구분",
+     "box": {
+      "x": 182,
+      "y": 632,
+      "w": 69,
+      "h": 34
+     },
+     "confidence": 0.99692302942276
+    },
+    {
+     "text": "인원",
+     "box": {
+      "x": 576,
+      "y": 632,
+      "w": 63,
+      "h": 33
+     },
+     "confidence": 0.9993932247161865
+    },
+    {
+     "text": "비고",
+     "box": {
+      "x": 968,
+      "y": 632,
+      "w": 66,
+      "h": 34
+     },
+     "confidence": 0.9957883358001709
+    },
+    {
+     "text": "출입 통제",
+     "box": {
+      "x": 965,
+      "y": 709,
+      "w": 151,
+      "h": 35
+     },
+     "confidence": 0.914359712600708
+    },
+    {
+     "text": "운영요원",
+     "box": {
+      "x": 182,
+      "y": 710,
+      "w": 139,
+      "h": 34
+     },
+     "confidence": 0.999433696269989
+    },
+    {
+     "text": "2명",
+     "box": {
+      "x": 573,
+      "y": 710,
+      "w": 50,
+      "h": 34
+     },
+     "confidence": 0.9987489581108093
+    },
+    {
+     "text": "안전요원",
+     "box": {
+      "x": 184,
+      "y": 788,
+      "w": 137,
+      "h": 34
+     },
+     "confidence": 0.9990656822919846
+    },
+    {
+     "text": "1명",
+     "box": {
+      "x": 575,
+      "y": 788,
+      "w": 48,
+      "h": 34
+     },
+     "confidence": 0.9998214542865753
+    },
+    {
+     "text": "계단구간",
+     "box": {
+      "x": 966,
+      "y": 788,
+      "w": 153,
+      "h": 34
+     },
+     "confidence": 0.9976936429738998
+    },
+    {
+     "text": "조명",
+     "box": {
+      "x": 182,
+      "y": 867,
+      "w": 65,
+      "h": 33
+     },
+     "confidence": 0.999062567949295
+    },
+    {
+     "text": "유도등",
+     "box": {
+      "x": 573,
+      "y": 867,
+      "w": 105,
+      "h": 33
+     },
+     "confidence": 0.9996063510576884
+    },
+    {
+     "text": "야간동선",
+     "box": {
+      "x": 967,
+      "y": 867,
+      "w": 149,
+      "h": 33
+     },
+     "confidence": 0.9974956214427948
+    }
+   ]
+  }
+ ],
+ "_fixture": {
+  "kordoc": "4.22.16",
+  "flags": [
+   "--format",
+   "json",
+   "--ocr-lines",
+   "-d"
+  ],
+  "pdf_sha256": "f8b89e6235b9c5af3339522a8dba757462aba4a966adbe0366d0d5a7b1f4021f"
+ }
+}

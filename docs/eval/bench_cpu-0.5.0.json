@@ -1,0 +1,204 @@
+{
+ "label": "cpu-0.5.0",
+ "ngl": 0,
+ "binary": "b11988-vulkan-x64",
+ "model": "소형 로컬 언어 모델",
+ "model_sha256": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+ "model_bytes": 2497280256,
+ "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+ "cpu_count": 24,
+ "gpu_mem_before": "1413 MiB, 12227 MiB",
+ "load_s": 2.51,
+ "gpu_mem_loaded": "1413 MiB, 12227 MiB",
+ "cases": {
+  "2026-0731": {
+   "case_id": "c_c23e4d254f2e",
+   "first_screen_s": 4.89,
+   "ingest_s": 14.28,
+   "decided": true
+  },
+  "2026-0802": {
+   "case_id": "c_0f35cf8d8186",
+   "first_screen_s": 2.4,
+   "ingest_s": 7.83,
+   "decided": true
+  }
+ },
+ "items": [
+  {
+   "case": "2026-0731",
+   "item": "A-01",
+   "verdict": "met",
+   "reason": "확률 1.00 · 근거 행사계획서 1쪽",
+   "probability": 0.9986,
+   "probs": {
+    "met": 0.9986,
+    "mismatch": 0.0,
+    "supplement": 0.0,
+    "defer": 0.0014
+   },
+   "letter_mass_min": 1.0,
+   "evidence": [
+    "행사계획서 1쪽",
+    "행사계획서 1쪽",
+    "행사계획서 1쪽"
+   ],
+   "latency_ms_median": 1938.5,
+   "latency_ms_all": [
+    4167.0,
+    1938.5,
+    1849.9
+   ],
+   "prompt_tokens": 427,
+   "prompt_tps_median": 237.2
+  },
+  {
+   "case": "2026-0731",
+   "item": "C-04",
+   "verdict": "defer",
+   "reason": "근거 부족(모델 판단) · 확률 0.94 · 담당자 확인",
+   "probability": 0.9402,
+   "probs": {
+    "met": 0.0591,
+    "mismatch": 0.0001,
+    "supplement": 0.0006,
+    "defer": 0.9402
+   },
+   "letter_mass_min": 1.0,
+   "evidence": [
+    "행사계획서 1쪽",
+    "행사계획서 1쪽",
+    "운영요원배치표 1쪽"
+   ],
+   "latency_ms_median": 2072.0,
+   "latency_ms_all": [
+    1926.3,
+    2072.0,
+    2115.6
+   ],
+   "prompt_tokens": 441,
+   "prompt_tps_median": 236.7
+  },
+  {
+   "case": "2026-0731",
+   "item": "C-05",
+   "verdict": "defer",
+   "reason": "근거에 스캔본 글자 인식 포함(행사일정표 2쪽) · 담당자 원문 확인",
+   "probability": 0.5302,
+   "probs": {
+    "met": 0.5302,
+    "mismatch": 0.0062,
+    "supplement": 0.001,
+    "defer": 0.4626
+   },
+   "letter_mass_min": 1.0,
+   "evidence": [
+    "행사일정표 2쪽",
+    "행사계획서 1쪽",
+    "행사일정표 1쪽"
+   ],
+   "latency_ms_median": 4045.6,
+   "latency_ms_all": [
+    4074.1,
+    3968.7,
+    4045.6
+   ],
+   "prompt_tokens": 732,
+   "prompt_tps_median": 190.3
+  },
+  {
+   "case": "2026-0802",
+   "item": "A-01",
+   "verdict": "met",
+   "reason": "확률 1.00 · 근거 행사계획서 1쪽",
+   "probability": 0.9993,
+   "probs": {
+    "met": 0.9993,
+    "mismatch": 0.0,
+    "supplement": 0.0,
+    "defer": 0.0007
+   },
+   "letter_mass_min": 1.0,
+   "evidence": [
+    "행사계획서 1쪽",
+    "행사계획서 1쪽",
+    "행사계획서 1쪽"
+   ],
+   "latency_ms_median": 1858.3,
+   "latency_ms_all": [
+    4306.6,
+    1858.3,
+    1830.2
+   ],
+   "prompt_tokens": 360,
+   "prompt_tps_median": 213.9
+  },
+  {
+   "case": "2026-0802",
+   "item": "C-04",
+   "verdict": "met",
+   "reason": "확률 0.90 · 근거 행사계획서 1쪽",
+   "probability": 0.898,
+   "probs": {
+    "met": 0.898,
+    "mismatch": 0.0,
+    "supplement": 0.0002,
+    "defer": 0.1017
+   },
+   "letter_mass_min": 1.0,
+   "evidence": [
+    "행사계획서 1쪽",
+    "행사계획서 1쪽",
+    "운영요원배치표 1쪽"
+   ],
+   "latency_ms_median": 1911.1,
+   "latency_ms_all": [
+    1911.1,
+    1957.4,
+    1886.6
+   ],
+   "prompt_tokens": 362,
+   "prompt_tps_median": 208.0
+  },
+  {
+   "case": "2026-0802",
+   "item": "C-05",
+   "verdict": "defer",
+   "reason": "근거 부족(모델 판단) · 확률 0.99 · 담당자 확인",
+   "probability": 0.9872,
+   "probs": {
+    "met": 0.0127,
+    "mismatch": 0.0001,
+    "supplement": 0.0001,
+    "defer": 0.9872
+   },
+   "letter_mass_min": 1.0,
+   "evidence": [
+    "행사일정표 1쪽",
+    "행사계획서 1쪽",
+    "행사계획서 1쪽"
+   ],
+   "latency_ms_median": 2591.8,
+   "latency_ms_all": [
+    5111.0,
+    2526.3,
+    2591.8
+   ],
+   "prompt_tokens": 495,
+   "prompt_tps_median": 204.3
+  }
+ ],
+ "generation": [
+  {
+   "predicted_n": 128,
+   "predicted_per_second": 26.9,
+   "latency_ms": 4921.2
+  },
+  {
+   "predicted_n": 128,
+   "predicted_per_second": 26.1,
+   "latency_ms": 5030.2
+  }
+ ],
+ "gpu_mem_peak_after": "1413 MiB, 12227 MiB"
+}

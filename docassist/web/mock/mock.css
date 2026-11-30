@@ -1,0 +1,75 @@
+/* FICTIONAL mock application screen. Plain web-form look, paper-light frame. */
+:root {
+  --bg: #F7F4EC;
+  --surface: #EFE9DC;
+  --web: #FFFFFF;
+  --ink: #1B1F27;
+  --body: #4C4A45;
+  --muted: #6E6A60;
+  --field: #C9C3B6;
+  --line: rgba(26, 26, 26, .10);
+  --accent: #A8432C;
+  --font: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --mono: "D2Coding", "Consolas", ui-monospace, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--web); color: var(--ink); font: 15px/1.5 var(--font); word-break: keep-all; }
+button, input, select { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+
+.test-banner { background: var(--ink); color: #F2EEE5; font-size: 13px; padding: 7px 24px; letter-spacing: .01em; }
+
+.site { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  padding: 12px 34px; background: var(--surface); border-bottom: 1px solid var(--line); }
+.site-name { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+.site-name small { font-weight: 500; font-size: 13px; color: var(--muted); font-family: var(--font); }
+.mark { width: 22px; height: 22px; border-radius: 5px; background: var(--ink); position: relative; }
+.mark::after { content: ""; position: absolute; inset: 6px; border-radius: 2px; background: var(--bg);
+  clip-path: polygon(0 0, 100% 0, 100% 55%, 55% 55%, 55% 100%, 0 100%); }
+.login { display: flex; align-items: center; gap: 8px; font-size: 13px; }
+.login-lab { color: var(--muted); font-weight: 600; }
+.login input { width: 120px; height: 32px; padding: 0 10px; border: 1px solid var(--field); border-radius: 6px; background: #fff; }
+.login button { height: 32px; padding: 0 14px; border: 1px solid var(--ink); border-radius: 6px; background: #fff; font-weight: 600; cursor: pointer; }
+
+.page { max-width: 1160px; padding: 22px 34px 28px; }
+h1 { margin: 0; font-size: 23px; font-weight: 700; letter-spacing: -.01em; }
+h1 small { font-size: 14px; font-weight: 500; color: var(--muted); margin-left: 10px; }
+
+.steps { display: flex; gap: 26px; margin: 12px 0 18px; padding-bottom: 0; border-bottom: 1px solid var(--line); }
+.steps button { border: 0; background: none; padding: 0 0 10px; font-size: 15px; color: var(--muted);
+  border-bottom: 2px solid transparent; margin-bottom: -1px; cursor: pointer; }
+.steps button[aria-selected="true"] { color: var(--ink); font-weight: 700; border-bottom-color: var(--ink); }
+
+.form { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 30px; }
+.form.one { grid-template-columns: 1fr; max-width: 560px; }
+.fld { margin: 0; padding: 0 0 8px; border: 0; min-width: 0; }
+.fld .lb { display: inline-block; font-size: 14px; font-weight: 600; color: var(--body); margin-bottom: 5px; padding: 0; }
+.fld input[type="text"], .fld input[type="tel"], .fld input[type="number"], .fld input[type="date"], .fld select {
+  width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--field); border-radius: 6px; background: #fff; font-size: 16px; }
+.fld input[type="file"] { display: block; font-size: 14px; padding: 6px 4px; }
+.unit { display: flex; align-items: center; gap: 8px; }
+.unit span { color: var(--muted); }
+.range { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 8px; }
+.range span { color: var(--muted); }
+.radio { display: flex; gap: 22px; height: 40px; align-items: center; font-size: 16px; }
+.radio label { display: flex; align-items: center; gap: 8px; }
+.radio input { width: 16px; height: 16px; accent-color: var(--ink); }
+
+.confirm-text { color: var(--body); margin: 4px 0 14px; }
+.agree { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border: 1px solid var(--field); border-radius: 6px; max-width: 640px; }
+.agree input { width: 18px; height: 18px; accent-color: var(--ink); }
+
+.pbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 22px;
+  padding-top: 16px; border-top: 1px solid var(--line); }
+.pagelab { margin: 0; font-size: 13px; color: var(--muted); }
+.pbtns { display: flex; gap: 10px; }
+.pbtns button { height: 44px; padding: 0 22px; border: 1px solid var(--field); border-radius: 6px; background: #fff;
+  font-size: 15px; font-weight: 600; cursor: pointer; }
+.pbtns button.submit { background: var(--ink); color: #F2EEE5; border-color: var(--ink); }
+.mock-msg { margin: 14px 0 0; padding: 10px 14px; border-radius: 6px; background: var(--accent); color: #FBF7F0; font-weight: 600; display: inline-block; }
+
+@media (max-width: 760px) {
+  .form { grid-template-columns: 1fr; }
+  .page, .site { padding-left: 16px; padding-right: 16px; }
+}

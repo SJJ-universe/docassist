@@ -1,0 +1,85 @@
+{
+ "success": true,
+ "fileType": "pdf",
+ "markdown": "1일차 13:00 개회 및 안전 안내 1일차 15:00 체험 마당\n\n1일차 18:00 저녁 식사\n\n![image](image_001.png)",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "1일차 13:00 개회 및 안전 안내 1일차 15:00 체험 마당",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 40,
+    "y": 722,
+    "width": 151,
+    "height": 31
+   },
+   "style": {
+    "fontSize": 11,
+    "fontName": "g_d1_f1"
+   }
+  },
+  {
+   "type": "paragraph",
+   "text": "1일차 18:00 저녁 식사",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 40,
+    "y": 702,
+    "width": 110,
+    "height": 11
+   },
+   "style": {
+    "fontSize": 11,
+    "fontName": "g_d1_f1"
+   }
+  },
+  {
+   "type": "image",
+   "text": "image_001.png",
+   "pageNumber": 1
+  }
+ ],
+ "metadata": {
+  "pageCount": 1,
+  "pageMode": "layout"
+ },
+ "pageQuality": [
+  {
+   "page": 1,
+   "textChars": 39,
+   "hangulRatio": 0.5384615384615384,
+   "controlCharRatio": 0,
+   "replacementCharRatio": 0,
+   "puaRatio": 0,
+   "hangulNoBatchimRatio": 0.47619047619047616,
+   "hangulRareBatchimRatio": 0,
+   "needsOcr": false
+  }
+ ],
+ "qualitySummary": {
+  "totalPages": 1,
+  "totalTextChars": 39,
+  "avgHangulRatio": 0.5384615384615384,
+  "avgControlCharRatio": 0,
+  "avgReplacementCharRatio": 0,
+  "avgPuaRatio": 0,
+  "lowTextPageCount": 0,
+  "highPuaPageCount": 0,
+  "needsOcr": false,
+  "ocrCandidatePages": []
+ },
+ "pageCount": 1,
+ "ocrLines": [],
+ "_fixture": {
+  "kordoc": "4.22.16",
+  "flags": [
+   "--format",
+   "json",
+   "--ocr-lines",
+   "-d"
+  ],
+  "pdf_sha256": "3b3558903866b3351783c2d5984e0a5582cf3bb14ca4537c4d0f2233683ca499"
+ }
+}

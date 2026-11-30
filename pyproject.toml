@@ -1,0 +1,12 @@
+[project]
+name = "docassist"
+version = "0.5.0"
+description = "Local assistant that checks submitted papers against a standards document (PoC)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+    "kordoc: needs the vendored kordoc engine (node + vendor/kordoc)",
+]

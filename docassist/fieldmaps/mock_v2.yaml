@@ -1,0 +1,113 @@
+# Field map (칸 대응표) for the FICTIONAL mock application screen served at /mock/apply.
+#
+# One file per screen version. The engine picks the map whose `signature` matches the
+# scanned page, then maps each on-screen control (selector) to a canonical field key
+# (docassist.models.FIELD_KEYS). A map hit is trusted at `defaults.map_confidence`;
+# unknown screens fall back to label similarity and then to model_judge.choose.
+#
+# Entry keys:
+#   selector        CSS selector of the control as the content script reports it (#id or [name="..."])
+#   key             FIELD_KEYS key (omit for file inputs)
+#   type            text | number | date | tel | select | radio | file
+#   transform       iso_date (yyyy-mm-dd) | dot_date (yyyy.mm.dd) | kor_date (yyyy. m. d.) | int
+#                   | select_text (pick the option whose text matches) | bool_choice (uses `choices`)
+#   min_confidence  below this the field stays empty (default: defaults.min_confidence)
+#   compare_with    a second key that must agree (participants vs staffing_basis)
+#   conflict_note   note when documents disagree; {doc} {josa} {value} are filled in
+#   check           extra rule from autofill.CHECKS (covers_event: insurance covers the event days)
+#   attach          document type to attach to a file input (only when the case has that document)
+#
+# Controls listed under never_touch are refused by the engine and the content script
+# (login, password, consent, buttons). The content script also refuses them on its own.
+
+id: mock_v2
+title: 시험용 가상 신청 화면 v2
+enabled: true
+screen_version: "2"
+signature:
+  meta: mock-apply-v2                 # <meta name="da-form" content="mock-apply-v2">
+  path: /mock/apply
+  title_contains: 시험용 가상 화면
+defaults:
+  map_confidence: 0.99
+  min_confidence: 0.80
+
+never_touch:
+  - "#login_id"
+  - "#login_pw"
+  - "#login_btn"
+  - "#agree_privacy"
+  - "#btn_save"
+  - "#btn_prev"
+  - "#btn_submit"
+
+fields:
+  # 1 기관 정보
+  - selector: "#org_name"
+    key: org_name
+    type: text
+  - selector: "#apply_kind"
+    key: application_kind
+    type: select
+    transform: select_text
+
+  # 2 행사 정보
+  - selector: "#ev_name"
+    key: event_name
+    type: text
+  - selector: "#ev_place"
+    key: venue
+    type: text
+  - selector: "#ev_type"
+    key: event_type
+    type: select
+    transform: select_text
+  - selector: "#staff_cnt"
+    key: staff_count
+    type: number
+    transform: int
+  - selector: "#ev_start"
+    key: period_start
+    type: date
+    transform: iso_date
+  - selector: "#ev_end"
+    key: period_end
+    type: date
+    transform: iso_date
+  - selector: "#manager_tel"
+    key: manager_contact            # personal data: always left empty for the person to type
+    type: tel
+  - selector: "#target"
+    key: target
+    type: text
+  - selector: 'input[name="ins_yn"]'
+    key: insurance_joined
+    type: radio
+    transform: bool_choice
+    choices:
+      "true": "Y"
+      "false": "N"
+  - selector: "#join_cnt"
+    key: participants
+    type: number
+    transform: int
+    compare_with: staffing_basis
+    conflict_note: "확인 필요 · {doc}{josa} {value} 기준"
+  - selector: "#ins_from"
+    key: insurance_start
+    type: text
+    transform: dot_date
+    check: covers_event
+  - selector: "#ins_to"
+    key: insurance_end
+    type: text
+    transform: dot_date
+    check: covers_event
+
+  # 3 첨부 서류
+  - selector: "#file_plan"
+    type: file
+    attach: plan
+  - selector: "#file_qual"
+    type: file
+    attach: qualification

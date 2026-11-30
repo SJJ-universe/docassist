@@ -1,0 +1,139 @@
+{
+ "success": true,
+ "fileType": "pdf",
+ "markdown": "HUT발·수\n\n영영 정영공 11\\~100\n\n![image](image_001.png)",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "HUT발·수",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 368,
+    "y": 245,
+    "width": 154,
+    "height": 15
+   },
+   "style": {
+    "fontSize": 17,
+    "fontName": "ocr"
+   }
+  },
+  {
+   "type": "paragraph",
+   "text": "영영 정영공 11~100",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 327,
+    "y": 126,
+    "width": 196,
+    "height": 44
+   },
+   "style": {
+    "fontSize": 16,
+    "fontName": "ocr"
+   }
+  },
+  {
+   "type": "image",
+   "text": "image_001.png",
+   "pageNumber": 1
+  }
+ ],
+ "metadata": {
+  "pageCount": 1,
+  "pageMode": "layout"
+ },
+ "warnings": [
+  {
+   "page": 1,
+   "message": "페이지 1: 저신뢰 OCR 라인 4개 폐기 (인식 결손 가능)",
+   "code": "OCR_LOW_CONF"
+  },
+  {
+   "message": "1개 페이지에 OCR 적용 (내장 PP-OCRv5)",
+   "code": "OCR_APPLIED"
+  }
+ ],
+ "isImageBased": true,
+ "pageQuality": [
+  {
+   "page": 1,
+   "textChars": 0,
+   "hangulRatio": 0,
+   "controlCharRatio": 0,
+   "replacementCharRatio": 0,
+   "puaRatio": 0,
+   "hangulNoBatchimRatio": 0,
+   "hangulRareBatchimRatio": 0,
+   "needsOcr": true,
+   "ocrReason": "low_text",
+   "ocrApplied": true
+  }
+ ],
+ "qualitySummary": {
+  "totalPages": 1,
+  "totalTextChars": 0,
+  "avgHangulRatio": 0,
+  "avgControlCharRatio": 0,
+  "avgReplacementCharRatio": 0,
+  "avgPuaRatio": 0,
+  "lowTextPageCount": 1,
+  "highPuaPageCount": 0,
+  "needsOcr": false,
+  "ocrCandidatePages": []
+ },
+ "pageCount": 1,
+ "ocrLines": [
+  {
+   "pageNumber": 1,
+   "width": 1785,
+   "height": 2526,
+   "scale": 3,
+   "deskewAngle": 0,
+   "lines": [
+    {
+     "text": "HUT발·수",
+     "box": {
+      "x": 1103,
+      "y": 1747,
+      "w": 463,
+      "h": 45
+     },
+     "confidence": 0.5497065509359041
+    },
+    {
+     "text": "영영 정영공",
+     "box": {
+      "x": 981,
+      "y": 2016,
+      "w": 587,
+      "h": 44
+     },
+     "confidence": 0.5494885072112083
+    },
+    {
+     "text": "11~100",
+     "box": {
+      "x": 1092,
+      "y": 2105,
+      "w": 476,
+      "h": 44
+     },
+     "confidence": 0.5840052689115206
+    }
+   ]
+  }
+ ],
+ "_fixture": {
+  "kordoc": "4.22.16",
+  "flags": [
+   "--format",
+   "json",
+   "--ocr-lines",
+   "-d"
+  ],
+  "pdf_sha256": "7985507d05ea950eb7cb6c2decb6ef57adace4cdbbc5b0fa379d875459043786"
+ }
+}

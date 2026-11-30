@@ -1,0 +1,598 @@
+{
+ "success": true,
+ "fileType": "pdf",
+ "markdown": "유\n\n| B | 유 | rY |\n| --- | --- | --- |\n| 0묘 0요 >뜨 rY |  | \\| |\n| :0 | \\| | HU U |\n| 「요 | H | H 2 |\n| on 0묘 2요 |  | 「우 |\n| 0 |  | 「소 |\n| 0 2 | 「우 |  |\n| 「소 | 「소 | 아 |\n\n0\n\n곧\n\n![image](image_001.png)",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "유",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 751,
+    "y": 524,
+    "width": 11,
+    "height": 10
+   },
+   "style": {
+    "fontSize": 11,
+    "fontName": "ocr"
+   }
+  },
+  {
+   "type": "table",
+   "table": {
+    "rows": 8,
+    "cols": 3,
+    "cells": [
+     [
+      {
+       "text": "B",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "유",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "rY",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "0묘 0요 >뜨 rY",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "|",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": ":0",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "|",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "HU U",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "「요",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "H",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "H 2",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "on 0묘 2요",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "「우",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "0",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "「소",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "0 2",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "「우",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "「소",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "「소",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "아",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ]
+    ],
+    "hasHeader": true
+   },
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 613,
+    "y": 404,
+    "width": 150,
+    "height": 120
+   }
+  },
+  {
+   "type": "paragraph",
+   "text": "0",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 668,
+    "y": 382,
+    "width": 10,
+    "height": 6
+   },
+   "style": {
+    "fontSize": 7,
+    "fontName": "ocr"
+   }
+  },
+  {
+   "type": "paragraph",
+   "text": "곧",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 614,
+    "y": 345,
+    "width": 13,
+    "height": 11
+   },
+   "style": {
+    "fontSize": 12,
+    "fontName": "ocr"
+   }
+  },
+  {
+   "type": "image",
+   "text": "image_001.png",
+   "pageNumber": 1
+  }
+ ],
+ "metadata": {
+  "pageCount": 1,
+  "pageMode": "layout"
+ },
+ "warnings": [
+  {
+   "page": 1,
+   "message": "페이지 1: 저신뢰 OCR 라인 18개 폐기 (인식 결손 가능)",
+   "code": "OCR_LOW_CONF"
+  },
+  {
+   "message": "1개 페이지에 OCR 적용 (내장 PP-OCRv5)",
+   "code": "OCR_APPLIED"
+  }
+ ],
+ "pageQuality": [
+  {
+   "page": 1,
+   "textChars": 10,
+   "hangulRatio": 1,
+   "controlCharRatio": 0,
+   "replacementCharRatio": 0,
+   "puaRatio": 0,
+   "hangulNoBatchimRatio": 0.5,
+   "hangulRareBatchimRatio": 0,
+   "needsOcr": true,
+   "ocrReason": "low_text",
+   "ocrApplied": true
+  }
+ ],
+ "qualitySummary": {
+  "totalPages": 1,
+  "totalTextChars": 10,
+  "avgHangulRatio": 1,
+  "avgControlCharRatio": 0,
+  "avgReplacementCharRatio": 0,
+  "avgPuaRatio": 0,
+  "lowTextPageCount": 1,
+  "highPuaPageCount": 0,
+  "needsOcr": false,
+  "ocrCandidatePages": []
+ },
+ "pageCount": 1,
+ "ocrLines": [
+  {
+   "pageNumber": 1,
+   "width": 2526,
+   "height": 1785,
+   "scale": 3,
+   "deskewAngle": 0,
+   "lines": [
+    {
+     "text": "유",
+     "box": {
+      "x": 2253,
+      "y": 183,
+      "w": 34,
+      "h": 31
+     },
+     "confidence": 0.9067167639732361
+    },
+    {
+     "text": "B",
+     "box": {
+      "x": 2000,
+      "y": 213,
+      "w": 39,
+      "h": 37
+     },
+     "confidence": 0.5316025614738464
+    },
+    {
+     "text": "유",
+     "box": {
+      "x": 2080,
+      "y": 214,
+      "w": 40,
+      "h": 37
+     },
+     "confidence": 0.8967947363853455
+    },
+    {
+     "text": "rY",
+     "box": {
+      "x": 2254,
+      "y": 219,
+      "w": 33,
+      "h": 31
+     },
+     "confidence": 0.5495881512761116
+    },
+    {
+     "text": "rY",
+     "box": {
+      "x": 2082,
+      "y": 255,
+      "w": 38,
+      "h": 37
+     },
+     "confidence": 0.5326298177242279
+    },
+    {
+     "text": "0요",
+     "box": {
+      "x": 1920,
+      "y": 257,
+      "w": 40,
+      "h": 32
+     },
+     "confidence": 0.9931893944740295
+    },
+    {
+     "text": "0묘",
+     "box": {
+      "x": 1841,
+      "y": 258,
+      "w": 40,
+      "h": 30
+     },
+     "confidence": 0.9681638181209564
+    },
+    {
+     "text": ">뜨",
+     "box": {
+      "x": 2000,
+      "y": 259,
+      "w": 39,
+      "h": 32
+     },
+     "confidence": 0.676847293972969
+    },
+    {
+     "text": "|",
+     "box": {
+      "x": 2258,
+      "y": 267,
+      "w": 26,
+      "h": 32
+     },
+     "confidence": 0.9450368285179138
+    },
+    {
+     "text": "HU",
+     "box": {
+      "x": 2260,
+      "y": 308,
+      "w": 24,
+      "h": 23
+     },
+     "confidence": 0.7082774192094803
+    },
+    {
+     "text": ":0",
+     "box": {
+      "x": 1840,
+      "y": 311,
+      "w": 40,
+      "h": 37
+     },
+     "confidence": 0.5687743052840233
+    },
+    {
+     "text": "|",
+     "box": {
+      "x": 2087,
+      "y": 311,
+      "w": 29,
+      "h": 37
+     },
+     "confidence": 0.9915334582328796
+    },
+    {
+     "text": "U",
+     "box": {
+      "x": 2262,
+      "y": 344,
+      "w": 22,
+      "h": 22
+     },
+     "confidence": 0.5108022093772888
+    },
+    {
+     "text": "「요",
+     "box": {
+      "x": 2000,
+      "y": 356,
+      "w": 39,
+      "h": 31
+     },
+     "confidence": 0.9234753251075745
+    },
+    {
+     "text": "H",
+     "box": {
+      "x": 1850,
+      "y": 359,
+      "w": 27,
+      "h": 26
+     },
+     "confidence": 0.9631897211074829
+    },
+    {
+     "text": "H",
+     "box": {
+      "x": 2089,
+      "y": 359,
+      "w": 28,
+      "h": 27
+     },
+     "confidence": 0.9654638171195984
+    },
+    {
+     "text": "on",
+     "box": {
+      "x": 1841,
+      "y": 395,
+      "w": 38,
+      "h": 61
+     },
+     "confidence": 0.742302268743515
+    },
+    {
+     "text": "2",
+     "box": {
+      "x": 1924,
+      "y": 395,
+      "w": 31,
+      "h": 18
+     },
+     "confidence": 0.5386418104171753
+    },
+    {
+     "text": "2",
+     "box": {
+      "x": 2003,
+      "y": 410,
+      "w": 31,
+      "h": 18
+     },
+     "confidence": 0.829488217830658
+    },
+    {
+     "text": "0묘",
+     "box": {
+      "x": 1920,
+      "y": 422,
+      "w": 40,
+      "h": 30
+     },
+     "confidence": 0.9709278047084808
+    },
+    {
+     "text": "「우",
+     "box": {
+      "x": 2254,
+      "y": 424,
+      "w": 33,
+      "h": 31
+     },
+     "confidence": 0.9374679625034332
+    },
+    {
+     "text": "요",
+     "box": {
+      "x": 2003,
+      "y": 432,
+      "w": 31,
+      "h": 29
+     },
+     "confidence": 0.7252725958824158
+    },
+    {
+     "text": "「소",
+     "box": {
+      "x": 2254,
+      "y": 460,
+      "w": 33,
+      "h": 29
+     },
+     "confidence": 0.6207011342048645
+    },
+    {
+     "text": "0",
+     "box": {
+      "x": 2003,
+      "y": 465,
+      "w": 31,
+      "h": 19
+     },
+     "confidence": 0.939257800579071
+    },
+    {
+     "text": "0",
+     "box": {
+      "x": 2003,
+      "y": 488,
+      "w": 31,
+      "h": 19
+     },
+     "confidence": 0.8505666255950928
+    },
+    {
+     "text": "「우",
+     "box": {
+      "x": 2081,
+      "y": 495,
+      "w": 39,
+      "h": 37
+     },
+     "confidence": 0.9117484092712402
+    },
+    {
+     "text": "2",
+     "box": {
+      "x": 2012,
+      "y": 514,
+      "w": 7,
+      "h": 20
+     },
+     "confidence": 0.8839052319526672
+    },
+    {
+     "text": "「소",
+     "box": {
+      "x": 2081,
+      "y": 537,
+      "w": 39,
+      "h": 33
+     },
+     "confidence": 0.5769398063421249
+    },
+    {
+     "text": "「소",
+     "box": {
+      "x": 1921,
+      "y": 542,
+      "w": 39,
+      "h": 33
+     },
+     "confidence": 0.705319955945015
+    },
+    {
+     "text": "아",
+     "box": {
+      "x": 2253,
+      "y": 545,
+      "w": 35,
+      "h": 27
+     },
+     "confidence": 0.8275536894798279
+    },
+    {
+     "text": "0",
+     "box": {
+      "x": 2003,
+      "y": 619,
+      "w": 31,
+      "h": 19
+     },
+     "confidence": 0.8674414157867432
+    },
+    {
+     "text": "곧",
+     "box": {
+      "x": 1841,
+      "y": 716,
+      "w": 40,
+      "h": 33
+     },
+     "confidence": 0.663274347782135
+    }
+   ]
+  }
+ ],
+ "_fixture": {
+  "kordoc": "4.22.16",
+  "flags": [
+   "--format",
+   "json",
+   "--ocr-lines",
+   "-d"
+  ],
+  "pdf_sha256": "8d70c4cc969c1749f0e3e76948966facecbfb4f5a86b8bd36a99c5ec21276675"
+ }
+}

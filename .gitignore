@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.spec.bak
+
+# runtime data (real or sample case files never go into git)
+.data/
+DocAssist_data/
+
+# generated sample bundles (re-create with: python -m samples.make_samples)
+samples/out/
+
+# vendored engines are installed locally, not committed
+vendor/kordoc/node_modules/
+vendor/node/
+vendor/llama/
+models/
+
+# browser extension packaging output
+extension/*.zip

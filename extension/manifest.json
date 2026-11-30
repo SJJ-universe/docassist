@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "로컬 AI 도우미 (시험판)",
+  "short_name": "로컬 AI 도우미",
+  "version": "0.2.0",
+  "description": "이 PC의 서류 검토 보조 프로그램이 정리한 값을 신청 화면 칸에 채웁니다. 로그인·동의·제출은 담당자가 직접 합니다.",
+  "minimum_chrome_version": "116",
+  "action": {
+    "default_title": "로컬 AI 도우미 열기",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["sidePanel", "storage", "scripting"],
+  // Local engine only. Chromium match patterns without a port cover every port of the host
+  // (8765 in use, 8773 in tests; verified by tests/test_s2b_e2e.py). No other host is listed.
+  "host_permissions": ["http://127.0.0.1/*"]
+}

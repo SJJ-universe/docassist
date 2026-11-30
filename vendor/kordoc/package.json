@@ -1,0 +1,9 @@
+{
+  "name": "docassist-kordoc-vendor",
+  "private": true,
+  "description": "Pinned kordoc (MIT) document engine used by DocAssist. Installed locally; node_modules is not committed.",
+  "dependencies": {
+    "kordoc": "4.22.16",
+    "puppeteer-core": "25.12.0"
+  }
+}

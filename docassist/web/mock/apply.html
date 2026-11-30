@@ -1,0 +1,153 @@
+<!doctype html>
+<!-- FICTIONAL test screen for the autofill function. It copies no existing website: no agency
+     names, logos or branding. Nothing on this page is sent anywhere. -->
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="da-form" content="mock-apply-v2">
+  <title>시설 사용 신청(시험용 가상 화면)</title>
+  <link rel="stylesheet" href="/mock/mock.css">
+</head>
+<body>
+  <div class="test-banner" role="note">시험용 가상 화면 · 입력한 값은 어디에도 전송되지 않습니다</div>
+
+  <header class="site">
+    <div class="site-name"><span class="mark" aria-hidden="true"></span>시설 사용 신청 <small>가상 화면</small></div>
+    <form class="login" id="login_form" data-mock-protected autocomplete="off" aria-label="로그인">
+      <span class="login-lab">로그인</span>
+      <input id="login_id" name="login_id" type="text" placeholder="아이디" aria-label="아이디" autocomplete="username" data-mock-protected>
+      <input id="login_pw" name="login_pw" type="password" placeholder="비밀번호" aria-label="비밀번호" autocomplete="current-password" data-mock-protected>
+      <button id="login_btn" type="submit" data-mock-protected>로그인</button>
+    </form>
+  </header>
+
+  <main class="page">
+    <h1>시설 사용 신청(시험용 가상 화면)<small>신청 정보 입력</small></h1>
+    <nav class="steps" role="tablist" aria-label="신청 단계">
+      <button type="button" role="tab" data-tab="org" id="tab_org">1 기관 정보</button>
+      <button type="button" role="tab" data-tab="event" id="tab_event">2 행사 정보</button>
+      <button type="button" role="tab" data-tab="files" id="tab_files">3 첨부 서류</button>
+      <button type="button" role="tab" data-tab="confirm" id="tab_confirm">4 확인·제출</button>
+    </nav>
+
+    <form id="apply_form" novalidate autocomplete="off">
+      <!-- 1 기관 정보 -->
+      <section class="panel" data-panel="org" role="tabpanel" aria-labelledby="tab_org">
+        <div class="form">
+          <div class="fld">
+            <label class="lb" for="org_name">기관명</label>
+            <input id="org_name" name="org_name" type="text">
+          </div>
+          <div class="fld">
+            <label class="lb" for="apply_kind">신청 구분</label>
+            <select id="apply_kind" name="apply_kind">
+              <option value="">선택</option>
+              <option value="NEW">신규</option>
+              <option value="CHG">변경</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 행사 정보 -->
+      <section class="panel" data-panel="event" role="tabpanel" aria-labelledby="tab_event">
+        <div class="form">
+          <div class="fld">
+            <label class="lb" for="ev_name">행사명</label>
+            <input id="ev_name" name="ev_name" type="text">
+          </div>
+          <div class="fld">
+            <label class="lb" for="ev_place">행사 장소</label>
+            <input id="ev_place" name="ev_place" type="text">
+          </div>
+          <div class="fld">
+            <label class="lb" for="ev_type">행사 유형</label>
+            <select id="ev_type" name="ev_type">
+              <option value="">선택</option>
+              <option value="A1">일반단체 · 야외형</option>
+              <option value="A2">개인 · 야외형</option>
+              <option value="B1">실내형</option>
+              <option value="C1">거리형</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label class="lb" for="staff_cnt">운영요원 수</label>
+            <div class="unit"><input id="staff_cnt" name="staff_cnt" type="number" min="0" inputmode="numeric"><span>명</span></div>
+          </div>
+          <div class="fld" role="group" aria-labelledby="lb_period">
+            <span class="lb" id="lb_period">행사 기간</span>
+            <div class="range">
+              <input id="ev_start" name="ev_start" type="date" aria-label="행사 시작일">
+              <span aria-hidden="true">~</span>
+              <input id="ev_end" name="ev_end" type="date" aria-label="행사 종료일">
+            </div>
+          </div>
+          <div class="fld">
+            <label class="lb" for="manager_tel">현장 책임자 연락처</label>
+            <input id="manager_tel" name="manager_tel" type="tel" placeholder="010-0000-0000">
+          </div>
+          <div class="fld">
+            <label class="lb" for="target">참가 대상</label>
+            <input id="target" name="target" type="text">
+          </div>
+          <fieldset class="fld">
+            <legend class="lb">보험 가입</legend>
+            <div class="radio">
+              <label><input type="radio" name="ins_yn" value="Y">가입</label>
+              <label><input type="radio" name="ins_yn" value="N">미가입</label>
+            </div>
+          </fieldset>
+          <div class="fld">
+            <label class="lb" for="join_cnt">참가 인원</label>
+            <div class="unit"><input id="join_cnt" name="join_cnt" type="number" min="0" inputmode="numeric"><span>명</span></div>
+          </div>
+          <div class="fld" role="group" aria-labelledby="lb_cover">
+            <span class="lb" id="lb_cover">보장 기간</span>
+            <div class="range">
+              <input id="ins_from" name="ins_from" type="text" placeholder="2026.01.01" aria-label="보장 시작일">
+              <span aria-hidden="true">~</span>
+              <input id="ins_to" name="ins_to" type="text" placeholder="2026.01.01" aria-label="보장 종료일">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 첨부 서류 -->
+      <section class="panel" data-panel="files" role="tabpanel" aria-labelledby="tab_files">
+        <div class="form one">
+          <div class="fld">
+            <label class="lb" for="file_plan">행사계획서</label>
+            <input id="file_plan" name="file_plan" type="file" accept=".hwp,.hwpx,.pdf">
+          </div>
+          <div class="fld">
+            <label class="lb" for="file_qual">교육 이수 확인서</label>
+            <input id="file_qual" name="file_qual" type="file" accept=".hwp,.hwpx,.pdf,.png,.jpg">
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 확인·제출 -->
+      <section class="panel" data-panel="confirm" role="tabpanel" aria-labelledby="tab_confirm">
+        <p class="confirm-text">입력한 내용을 확인한 뒤 제출하세요. 시험 화면이라 제출해도 아무 곳에도 전송되지 않습니다.</p>
+        <label class="agree" data-mock-protected>
+          <input type="checkbox" id="agree_privacy" name="agree_privacy" data-mock-protected>
+          입력 내용이 사실임을 확인하고 개인정보 수집·이용에 동의합니다
+        </label>
+      </section>
+
+      <div class="pbar">
+        <p class="pagelab">로그인·제출은 담당자 직접</p>
+        <div class="pbtns">
+          <button type="button" id="btn_save">임시 저장</button>
+          <button type="button" id="btn_prev">이전</button>
+          <button type="submit" id="btn_submit" class="submit">제출</button>
+        </div>
+      </div>
+    </form>
+    <p class="mock-msg" id="mock_msg" role="status" aria-live="polite" hidden></p>
+  </main>
+
+  <script src="/mock/mock.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>서류 검토 보조</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234338CA'/%3E%3Cstop offset='.55' stop-color='%232563EB'/%3E%3Cstop offset='1' stop-color='%2306B6D4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M11 8.5h7.5l4 4V22a1.5 1.5 0 0 1-1.5 1.5H11A1.5 1.5 0 0 1 9.5 22V10A1.5 1.5 0 0 1 11 8.5z' fill='none' stroke='%23fff' stroke-width='1.9'/%3E%3Cpath d='m12.6 16.4 2.4 2.4 4.6-4.6' fill='none' stroke='%23fff' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="/static/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/css/base.css">
+  <link rel="stylesheet" href="/static/css/review.css">
+  <link rel="stylesheet" href="/static/css/opinion.css">
+  <link rel="stylesheet" href="/static/css/summary.css">
+  <link rel="stylesheet" href="/static/css/packs.css">
+</head>
+<body>
+  <!-- One icon sprite for the whole program (drawn for this program, no icon font, works offline) -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 15V4M7.5 8.5 12 4l4.5 4.5"/><path d="M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5.2c0 4.4 3 8.2 7 9.8 4-1.6 7-5.4 7-9.8V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></symbol>
+    <symbol id="i-user-check" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.6"/><path d="M2.8 20c.4-3.4 3-5.8 6.2-5.8s5.8 2.4 6.2 5.8"/><path d="m15.5 11.2 2.2 2.2 4-4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3M8.5 7.5h7M8.5 11h5"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3.5 8.5 4.5-8.5 4.5L3.5 8z"/><path d="m3.5 12.5 8.5 4.5 8.5-4.5M3.5 16.5 12 21l8.5-4.5"/></symbol>
+    <symbol id="i-extract" viewBox="0 0 24 24"><path d="M7 3h7l5 5v11a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M14 3v5h5"/><rect x="8" y="12" width="8" height="5" rx="1"/></symbol>
+    <symbol id="i-index" viewBox="0 0 24 24"><path d="M4 6h16M4 11h9M4 16h6"/><circle cx="16.5" cy="15.5" r="3"/><path d="m20.5 19.5-1.8-1.8"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M8 20h8M5 7h14"/><path d="M5 7 2.5 13a2.6 2.6 0 0 0 5 0zM19 7l-2.5 6a2.6 2.6 0 0 0 5 0z"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19.2 8.8a2.8 2.8 0 0 0-4-4L4 16z"/><path d="m13.8 6.2 4 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6"/></symbol>
+    <symbol id="i-panes" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2"/><path d="M9 4.5v15M15 4.5v15"/></symbol>
+    <symbol id="i-summary" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5V12l6 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5"/><path d="M5 20h14"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.2M12 16.8v.2"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2 2 0 0 1 5 5.5h4l2 2h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3L19.5 9"/><path d="M19.5 4v5h-5"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M5 5h14v10H10l-4 4v-4H5z"/><path d="M9 9h6M9 12h4"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11M17.5 6.5l-11 11"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><defs><linearGradient id="bm-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4338CA"/><stop offset=".55" stop-color="#2563EB"/><stop offset="1" stop-color="#06B6D4"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#bm-grad)"/><path d="M11 8.5h7.5l4 4V22a1.5 1.5 0 0 1-1.5 1.5H11A1.5 1.5 0 0 1 9.5 22V10A1.5 1.5 0 0 1 11 8.5z" fill="none" stroke="#fff" stroke-width="1.9"/><path d="m12.6 16.4 2.4 2.4 4.6-4.6" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="brand-name"><strong>서류 검토 보조</strong></span>
+      <span class="divider" aria-hidden="true"></span>
+      <nav class="topnav" aria-label="화면">
+        <button class="link-btn nav-btn" id="home-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-list"></use></svg>검토 건 목록</button>
+        <button class="link-btn nav-btn" id="packs-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-book"></use></svg>검토 기준</button>
+      </nav>
+      <span class="case-title" id="case-title"></span>
+    </div>
+    <div class="topbar-right">
+      <button class="link-btn nav-btn" id="guide-btn" type="button">처음 사용 안내</button>
+      <span class="host" id="host-label">127.0.0.1</span>
+      <span class="offline-chip" id="offline-chip" title="AI 처리와 자료 저장은 이 PC 안에서만 이루어집니다">오프라인 · 외부 전송 0건</span>
+    </div>
+  </header>
+
+  <!-- Home: two numbered steps (1 the standards in force, 2 the papers to check: the one filled button), then
+       the list of cases. Expert parts stay behind «자세히». -->
+  <main id="view-home" class="view">
+    <section class="hero" aria-label="서류 검토 두 단계">
+      <div class="mesh" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="hero-inner">
+        <section class="step-card step-criteria" id="step-criteria" aria-labelledby="step-criteria-title">
+          <span class="step-n" aria-hidden="true">1</span>
+          <div class="step-main">
+            <h2 class="step-title" id="step-criteria-title"><span class="sr">1 </span>기준 문서 넣기</h2>
+            <div class="criteria-strip" id="criteria-strip" aria-label="적용 기준">
+              <p class="cs-text"><span class="cs-lab">적용 기준</span><span class="mark-example" id="criteria-example" hidden>예시 기준(가상)</span><b id="criteria-title">불러오는 중</b><span class="cs-count" id="criteria-count"></span></p>
+            </div>
+            <p class="step-note" id="criteria-note" hidden></p>
+          </div>
+          <button class="text-btn" type="button" id="criteria-add">기준 문서 넣기<svg class="ic" aria-hidden="true"><use href="#i-chevron"></use></svg></button>
+        </section>
+
+        <section class="step-card step-papers" id="step-papers" aria-labelledby="step-papers-title">
+          <div class="step-head">
+            <span class="step-n" aria-hidden="true">2</span>
+            <h2 class="step-title" id="step-papers-title"><span class="sr">2 </span>검토할 서류 넣기</h2>
+          </div>
+          <section class="drop" id="drop" tabindex="0" aria-label="검토할 서류 넣기">
+            <span class="drop-icon" aria-hidden="true"><svg class="ic"><use href="#i-upload"></use></svg></span>
+            <h1 class="drop-title" id="drop-title">검토할 서류를 여기에 놓으세요</h1>
+            <p class="drop-sub">압축 파일(zip) · HWP · HWPX · PDF · 여러 건이 섞여 있어도 건별로 나눕니다</p>
+            <div class="drop-acts">
+              <button class="btn primary btn-lg" id="pick-btn" type="button">파일 선택</button>
+              <button class="text-btn" id="try-example" type="button" hidden>예시 서류로 써 보기<svg class="ic" aria-hidden="true"><use href="#i-chevron"></use></svg></button>
+            </div>
+            <input type="file" id="file-input" multiple hidden
+                   accept=".zip,.hwp,.hwpx,.pdf,.docx,.xlsx,.png,.jpg,.jpeg">
+            <p class="drop-progress" id="drop-progress" role="status" hidden></p>
+          </section>
+        </section>
+
+        <ul class="hero-facts" aria-label="자료 처리 원칙">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-shield"></use></svg>이 PC 안에서만 처리</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-file"></use></svg>원본 파일은 그대로</li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-user-check"></use></svg>최종 판단은 담당자</li>
+        </ul>
+        <div class="hero-inbox-slot" id="hero-inbox-slot"></div>
+      </div>
+    </section>
+
+    <div class="home-body" id="home-body">
+      <section class="case-list-wrap">
+        <div class="section-head">
+          <h2>검토 건</h2>
+          <span class="muted" id="case-count"></span>
+        </div>
+        <div id="case-list" class="case-list"></div>
+      </section>
+
+      <details class="advanced" id="advanced">
+        <summary><svg class="ic" aria-hidden="true"><use href="#i-sliders"></use></svg><span>자세히</span>
+          <small>자료 폴더 · 판정 모델 · 비교평가 · 외부 접속 기록</small></summary>
+        <div class="advanced-body" id="advanced-body">
+          <p class="muted adv-intro">자료 폴더와 기록, 판정 모델 상태를 확인합니다.</p>
+        </div>
+      </details>
+    </div>
+  </main>
+
+  <!-- Processing stage: shown while a dropped bundle is sorted and judged -->
+  <main id="view-process" class="view" hidden aria-live="polite"></main>
+
+  <!-- Review: summary (default landing) or steps + three panes -->
+  <main id="view-case" class="view is-summary" hidden>
+    <div class="case-nav">
+      <button type="button" class="summary-tab" id="summary-btn" aria-pressed="true"><svg class="ic" aria-hidden="true"><use href="#i-summary"></use></svg>요약</button>
+      <nav class="steps" id="steps" aria-label="처리 단계">
+        <button type="button" data-step="classify"><span>01</span>자동 분류</button>
+        <button type="button" data-step="extract"><span>02</span>문서 추출</button>
+        <button type="button" data-step="index"><span>03</span>근거 색인</button>
+        <button type="button" data-step="judge"><span>04</span>기준 판정</button>
+        <button type="button" data-step="opinion"><span>05</span>의견 초안</button>
+      </nav>
+    </div>
+    <div class="case-banner" id="case-banner" role="status" hidden></div>
+    <section class="case-summary" id="case-summary" aria-label="판정 요약"></section>
+    <div class="panes">
+      <section class="pane pane-docs" id="pane-docs" aria-label="제출 서류"></section>
+      <section class="pane pane-main" id="pane-main" aria-label="추출·판정"></section>
+      <section class="pane pane-opinion" id="pane-opinion" aria-label="검토 의견"></section>
+    </div>
+    <footer class="case-foot">
+      <span>확신 낮은 판정은 판단 유보 · 보완자료는 전후 비교로 재검토</span>
+      <span>최종 판단은 <strong>담당자</strong></span>
+    </footer>
+  </main>
+
+  <!-- Standards: the check items the user draws from their own standards documents -->
+  <main id="view-packs" class="view" hidden></main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/static/js/core.js"></script>
+  <script src="/static/js/text.js"></script>
+  <script src="/static/js/review.js"></script>
+  <script src="/static/js/opinion.js"></script>
+  <script src="/static/js/summary.js"></script>
+  <script src="/static/js/packs.js"></script>
+  <script src="/static/js/pairing.js"></script>
+  <script src="/static/js/eval.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+{
+ "success": true,
+ "fileType": "pdf",
+ "markdown": "야간 프로그램 안전 계획\n\n아래 표는 스캔본 첨부\n\n| 구분 | 인원 | 비고 |\n| --- | --- | --- |\n| 운영요원 | 2명 | 출입 통제 |\n| 안전요원 | 1명 | 계단구간 |\n| 조명 | 유도등 | 야간 동선 |\n\n![image](image_001.png)",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "야간 프로그램 안전 계획",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 61,
+    "y": 751,
+    "width": 130,
+    "height": 12
+   },
+   "style": {
+    "fontSize": 13,
+    "fontName": "ocr"
+   }
+  },
+  {
+   "type": "paragraph",
+   "text": "아래 표는 스캔본 첨부",
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 61,
+    "y": 729,
+    "width": 119,
+    "height": 11
+   },
+   "style": {
+    "fontSize": 13,
+    "fontName": "ocr"
+   }
+  },
+  {
+   "type": "table",
+   "table": {
+    "rows": 4,
+    "cols": 3,
+    "cells": [
+     [
+      {
+       "text": "구분",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "인원",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "비고",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "운영요원",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "2명",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "출입 통제",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "안전요원",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "1명",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "계단구간",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ],
+     [
+      {
+       "text": "조명",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "유도등",
+       "colSpan": 1,
+       "rowSpan": 1
+      },
+      {
+       "text": "야간 동선",
+       "colSpan": 1,
+       "rowSpan": 1
+      }
+     ]
+    ],
+    "hasHeader": true
+   },
+   "pageNumber": 1,
+   "bbox": {
+    "page": 1,
+    "x": 63.833333333333336,
+    "y": 590.5,
+    "width": 391.6666666666667,
+    "height": 104.66666666666663
+   }
+  },
+  {
+   "type": "image",
+   "text": "image_001.png",
+   "pageNumber": 1
+  }
+ ],
+ "metadata": {
+  "pageCount": 1,
+  "pageMode": "layout"
+ },
+ "warnings": [
+  {
+   "message": "1개 페이지에 OCR 적용 (내장 PP-OCRv5)",
+   "code": "OCR_APPLIED"
+  }
+ ],
+ "pageQuality": [
+  {
+   "page": 1,
+   "textChars": 19,
+   "hangulRatio": 1,
+   "controlCharRatio": 0,
+   "replacementCharRatio": 0,
+   "puaRatio": 0,
+   "hangulNoBatchimRatio": 0.5263157894736842,
+   "hangulRareBatchimRatio": 0,
+   "needsOcr": true,
+   "ocrReason": "low_text",
+   "ocrApplied": true
+  }
+ ],
+ "qualitySummary": {
+  "totalPages": 1,
+  "totalTextChars": 19,
+  "avgHangulRatio": 1,
+  "avgControlCharRatio": 0,
+  "avgReplacementCharRatio": 0,
+  "avgPuaRatio": 0,
+  "lowTextPageCount": 1,
+  "highPuaPageCount": 0,
+  "needsOcr": false,
+  "ocrCandidatePages": []
+ },
+ "pageCount": 1,
+ "ocrLines": [
+  {
+   "pageNumber": 1,
+   "width": 1785,
+   "height": 2526,
+   "scale": 3,
+   "deskewAngle": 0,
+   "lines": [
+    {
+     "text": "야간 프로그램 안전 계획",
+     "box": {
+      "x": 183,
+      "y": 238,
+      "w": 389,
+      "h": 35
+     },
+     "confidence": 0.9624230311467097
+    },
+    {
+     "text": "아래 표는 스캔본 첨부",
+     "box": {
+      "x": 184,
+      "y": 304,
+      "w": 356,
+      "h": 34
+     },
+     "confidence": 0.9984027246634165
+    },
+    {
+     "text": "구분",
+     "box": {
+      "x": 212,
+      "y": 465,
+      "w": 69,
+      "h": 34
+     },
+     "confidence": 0.9971282482147217
+    },
+    {
+     "text": "인원",
+     "box": {
+      "x": 606,
+      "y": 465,
+      "w": 63,
+      "h": 33
+     },
+     "confidence": 0.9989081919193268
+    },
+    {
+     "text": "비고",
+     "box": {
+      "x": 998,
+      "y": 465,
+      "w": 65,
+      "h": 34
+     },
+     "confidence": 0.9952864348888397
+    },
+    {
+     "text": "출입 통제",
+     "box": {
+      "x": 995,
+      "y": 542,
+      "w": 151,
+      "h": 35
+     },
+     "confidence": 0.9048884987831116
+    },
+    {
+     "text": "운영요원",
+     "box": {
+      "x": 212,
+      "y": 543,
+      "w": 139,
+      "h": 34
+     },
+     "confidence": 0.9995276182889938
+    },
+    {
+     "text": "2명",
+     "box": {
+      "x": 603,
+      "y": 543,
+      "w": 50,
+      "h": 34
+     },
+     "confidence": 0.9985248446464539
+    },
+    {
+     "text": "안전요원",
+     "box": {
+      "x": 213,
+      "y": 621,
+      "w": 138,
+      "h": 34
+     },
+     "confidence": 0.9998183399438858
+    },
+    {
+     "text": "1명",
+     "box": {
+      "x": 605,
+      "y": 621,
+      "w": 48,
+      "h": 34
+     },
+     "confidence": 0.9996939599514008
+    },
+    {
+     "text": "계단구간",
+     "box": {
+      "x": 996,
+      "y": 621,
+      "w": 153,
+      "h": 34
+     },
+     "confidence": 0.999357745051384
+    },
+    {
+     "text": "조명",
+     "box": {
+      "x": 213,
+      "y": 699,
+      "w": 64,
+      "h": 34
+     },
+     "confidence": 0.9992872774600983
+    },
+    {
+     "text": "야간 동선",
+     "box": {
+      "x": 997,
+      "y": 699,
+      "w": 149,
+      "h": 35
+     },
+     "confidence": 0.9253278732299804
+    },
+    {
+     "text": "유도등",
+     "box": {
+      "x": 603,
+      "y": 700,
+      "w": 105,
+      "h": 34
+     },
+     "confidence": 0.9983295400937399
+    }
+   ]
+  }
+ ],
+ "_fixture": {
+  "kordoc": "4.22.16",
+  "flags": [
+   "--format",
+   "json",
+   "--ocr-lines",
+   "-d"
+  ],
+  "pdf_sha256": "9015c34523f7c82008d44a67ce5e3476b28c966e255eb09014ce347bad814996"
+ }
+}

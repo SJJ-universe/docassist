@@ -1,0 +1,15 @@
+{
+  "_comment": "Components whose license is outside the permissive set but may ship, each with the reason. Keys are <kind>:<name> as used by packaging/buildlib.py. Anything else that is GPL/AGPL/LGPL/SSPL/BSL or unknown fails the build.",
+  "node:@img/sharp-win32-x64": {
+    "reason": "Prebuilt libvips (LGPL-3.0-or-later) and its dependencies as unmodified dynamic libraries (libvips-42.dll) loaded at run time by sharp, which kordoc needs to read image uploads (PNG/JPG). The full LGPL text and the upstream notices ship in licenses/; sources: https://github.com/lovell/sharp-libvips. The DLL stays a separate, replaceable file inside the bundle (vendor/kordoc/node_modules/@img/sharp-win32-x64/lib)."
+  },
+  "binary:PyInstaller bootloader": {
+    "reason": "GPL-2.0-or-later with the PyInstaller Bootloader Exception, which allows the bootloader to be combined with and distributed as part of a program under any license (see licenses/binary/PyInstaller_bootloader/COPYING.txt)."
+  },
+  "binary:Microsoft Visual C++ runtime": {
+    "reason": "msvcp140*.dll / vcruntime140*.dll placed next to llama-server and onnxruntime (app-local deployment, unmodified). These files are Distributable Code of the Microsoft Visual C++ Redistributable; Microsoft documents app-local deployment of these DLLs."
+  },
+  "data:Pretendard": {
+    "reason": "Pretendard Variable font (docassist/web/fonts/PretendardVariable.woff2, v1.3.9, unmodified) under the SIL Open Font License 1.1, which allows bundling and redistribution with any software as long as the font is not sold on its own and the licence travels with it. The licence text ships next to the font (docassist/web/fonts/OFL.txt, collected with every non-Python file of the package) and in packaging/licenses/Pretendard-OFL-1.1.txt for the notices."
+  }
+}

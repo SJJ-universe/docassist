@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>로컬 AI 도우미</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <main class="side">
+    <header class="sh"><b>로컬 AI 도우미</b><span id="host">127.0.0.1</span></header>
+    <p class="ss">AI 처리 이 PC 안 · 외부 통신 없음</p>
+
+    <nav class="spipe" aria-label="진행 단계">
+      <span data-step="load">불러오기<i></i></span>
+      <span data-step="extract">값 추출<i></i></span>
+      <span data-step="match">칸 짝짓기<i></i></span>
+      <span data-step="fill">채우기<i></i></span>
+    </nav>
+
+    <!-- Not connected yet: one action, put the 6-digit code in -->
+    <section id="connect" class="connect" hidden>
+      <p class="slab">프로그램 연결</p>
+      <p class="help">검토 화면 아래 «자세히 → 확장 연결»에서 연결 번호를 받아 아래 칸에 넣으세요. 번호는 5분 동안 한 번만 쓸 수 있습니다.</p>
+      <form id="pair-form" class="pair" autocomplete="off">
+        <input id="pair-code" inputmode="numeric" maxlength="7" placeholder="6자리 번호" aria-label="연결 번호 6자리">
+        <button class="sbtn" id="pair-btn" type="submit">연결</button>
+      </form>
+    </section>
+
+    <!-- Connected -->
+    <section id="work" class="work" hidden>
+      <label class="slab" for="case-select">검토 건</label>
+      <select id="case-select" class="case-select"></select>
+      <p class="splace" id="place">신청 자료를 불러오면 값과 근거 쪽을 표시합니다</p>
+      <div id="files" hidden></div>
+      <p class="slab" id="rows-lab" hidden>추출한 값 · 근거 쪽 · 칸 짝짓기 확률</p>
+      <div id="rows" class="rows"></div>
+    </section>
+
+    <p class="err" id="err" role="alert" hidden></p>
+
+    <footer class="sbot">
+      <div class="stoast" id="toast" hidden><b>입력 기록 저장</b>채운 칸·근거 쪽·시각 · 외부 전송 0건</div>
+      <div class="sprog" id="prog" hidden>채운 칸<b id="prog-n">0 / 0</b></div>
+      <button class="sbtn" id="main-btn" type="button" hidden>신청 자료 불러오기</button>
+      <div class="ssum" id="sum" hidden>
+        <div>채움<b id="n-fill">0</b></div>
+        <div class="a">확인 필요<b id="n-flag">0</b></div>
+        <div>빈칸<b id="n-blank">0</b></div>
+        <div class="a">첨부 없음<b id="n-noatt">0</b></div>
+      </div>
+      <p class="who">제출 버튼은 담당자 직접</p>
+
+      <details class="adv">
+        <summary>자세히</summary>
+        <label class="slab" for="engine">프로그램 주소</label>
+        <div class="adv-row">
+          <input id="engine" value="http://127.0.0.1:8765" spellcheck="false">
+          <button type="button" class="ghost" id="engine-save">저장</button>
+        </div>
+        <p class="help">이 PC에서 실행 중인 서류 검토 보조 프로그램 주소입니다. 보통 바꿀 필요가 없습니다.</p>
+        <button type="button" class="ghost" id="disconnect">연결 끊기</button>
+      </details>
+    </footer>
+  </main>
+  <script src="sidepanel.js"></script>
+</body>
+</html>

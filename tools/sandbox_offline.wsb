@@ -1,0 +1,33 @@
+<!-- Windows Sandbox configuration for the true no-network run (tools/sandbox_offline.py fills the
+     {placeholders}). Networking is disabled, so the sandbox has no network adapter at all; the
+     distribution is mapped read-only and only the output folder is writable. -->
+<Configuration>
+  <Networking>Disable</Networking>
+  <VGpu>Disable</VGpu>
+  <AudioInput>Disable</AudioInput>
+  <VideoInput>Disable</VideoInput>
+  <PrinterRedirection>Disable</PrinterRedirection>
+  <ClipboardRedirection>Disable</ClipboardRedirection>
+  <ProtectedClient>Disable</ProtectedClient>
+  <MemoryInMB>{MEMORY}</MemoryInMB>
+  <MappedFolders>
+    <MappedFolder>
+      <HostFolder>{DIST}</HostFolder>
+      <SandboxFolder>C:\DocAssist</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+    <MappedFolder>
+      <HostFolder>{CONTROL}</HostFolder>
+      <SandboxFolder>C:\DAControl</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+    <MappedFolder>
+      <HostFolder>{OUT}</HostFolder>
+      <SandboxFolder>C:\DAOut</SandboxFolder>
+      <ReadOnly>false</ReadOnly>
+    </MappedFolder>
+  </MappedFolders>
+  <LogonCommand>
+    <Command>cmd.exe /c C:\DAControl\run.cmd</Command>
+  </LogonCommand>
+</Configuration>
